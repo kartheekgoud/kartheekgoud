@@ -1,16 +1,39 @@
-## Hi there 👋
+Hi there! 👋 I'm kartheek Goud
 
-<!--
-**kartheekgoud/kartheekgoud** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 B.Tech Computer Science Engineering student
 
-Here are some ideas to get you started:
+💻 Aspiring Software Developer
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🚀 About Me
+
+- 🌱 I'm currently learning Python, JavaScript and Web Development.
+- 💡 Interested in Software Development and Full Stack Development.
+- 🛠️ I enjoy building beginner-friendly projects.
+- 🎯 My goal is to become a Software Developer.
+
+💻 Programming Languages
+
+- C
+- Python
+- JavaScript
+
+🧠 Computer Science
+
+- Object-Oriented Programming (OOPS)
+
+🌐 Web Technologies
+
+- HTML
+- CSS
+
+📂 Projects
+
+- Amazon Clone for Beginners using HTML and CSS
+
+📫 Connect With Me
+
+- GitHub: https://github.com/kartheekgoud
+
+---
+
+⭐ Thanks for visiting my profile!
